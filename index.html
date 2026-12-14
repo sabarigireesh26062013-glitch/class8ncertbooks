@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Class 8 Books | NCERT Library &amp; Publisher Catalogue</title>
+<meta name="author" content="Sabari Gireesh">
+<meta name="description" content="Class 8 books in one place: free NCERT textbooks (2026-27) plus a catalogue of workbooks, guides, foundation and Olympiad books from MTG, Pearson, Oswaal, Disha, Arihant, Educart and more.">
+<style>
+:root{
+  --bg:#f6f7fb; --card:#ffffff; --ink:#1b1f2a; --muted:#5b6475; --line:#e3e6ee;
+  --brand:#2f5bea; --brand-ink:#ffffff; --soft:#eaf0ff; --ok:#1f8f4e;
+  --maths:#2f5bea; --science:#0e9f8e; --social:#d9822b; --english:#8b4fd6; --hindi:#d6456b; --sanskrit:#a07a1a; --gk:#0a78b5; --multi:#5b6475;
+  --radius:14px; --shadow:0 1px 2px rgba(20,30,60,.06),0 4px 14px rgba(20,30,60,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f121a; --card:#171b26; --ink:#eef0f6; --muted:#a2abbd; --line:#272d3d; --soft:#1c2542; --shadow:none; --brand:#6d8dff; --brand-ink:#0b1020; --ok:#3fbf7a; --multi:#8d97ab}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header.hero{padding:28px 0 18px}
+.badge{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--brand);background:var(--soft);padding:4px 10px;border-radius:999px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:12px 0 8px}
+.lead{color:var(--muted);margin:0;max-width:60ch}
+.controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 10px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:6px;margin-bottom:10px}
+.tab{flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 10px;border-radius:12px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.tab small{display:block;font-size:11px;font-weight:500;opacity:.85}
+.credit{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.credit strong{color:var(--ink)}
+.tab[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.search{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+.search:focus{outline:2px solid var(--brand);outline-offset:1px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand);font-weight:600}
+.filters{display:flex;gap:8px;flex-wrap:wrap;padding-top:8px}
+.filters select{flex:1 1 150px;min-width:0;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:14px}
+.filters select:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.acc.free{color:var(--ok)}
+.acc.paid{color:var(--muted)}
+.credits{margin-top:6px;line-height:1.7}
+.credits strong{color:var(--ink)}
+.count{font-size:13px;color:var(--muted);padding-top:8px}
+.tab:focus-visible,.chip:focus-visible,.seg button:focus-visible,.btn:focus-visible,.ch a:focus-visible,.ch input:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+main{padding:18px 0 40px}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.book{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.book .top{padding:16px 16px 12px;border-top:5px solid var(--c)}
+.tag{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--c)}
+.book h2{margin:4px 0 2px;font-size:20px;line-height:1.25}
+.sub{margin:0;color:var(--muted);font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--ink);padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--c);color:#fff;font-weight:600}
+.btn{display:inline-block;text-decoration:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card)}
+.btn.primary{background:var(--c);border-color:var(--c);color:#fff}
+.btn.preview{border-color:var(--c);color:var(--c)}
+.btn.free{border-color:var(--ok);color:var(--ok)}
+.btn:hover{filter:brightness(.96)}
+.prog{height:6px;background:var(--line);border-radius:99px;margin-top:12px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--ok);width:0;transition:width .25s}
+.proglbl{font-size:12px;color:var(--muted);margin-top:4px}
+ol.chs{list-style:none;margin:0;padding:6px 0 8px;border-top:1px solid var(--line)}
+.ch{display:flex;align-items:center;gap:10px;padding:8px 16px}
+.ch+.ch{border-top:1px solid var(--line)}
+.ch input{width:18px;height:18px;flex:0 0 auto;accent-color:var(--ok)}
+.ch a{flex:1;text-decoration:none;display:flex;gap:10px;align-items:baseline;min-width:0}
+.ch a:hover .t{text-decoration:underline}
+.n{flex:0 0 auto;min-width:26px;color:var(--c);font-weight:700;font-variant-numeric:tabular-nums}
+.t{overflow-wrap:anywhere}
+.go{flex:0 0 auto;font-size:12px;color:var(--muted)}
+.ch.done .t{color:var(--muted)}
+.item{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.item h3{margin:2px 0 0;font-size:17px;line-height:1.3}
+.meta{margin:0;color:var(--muted);font-size:13px}
+.note2{margin:2px 0 0;color:var(--muted);font-size:12px}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+mark{background:#ffe58a;color:#1b1f2a;border-radius:3px;padding:0 2px}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+.note{margin-top:26px;padding:16px;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);font-size:14px}
+.note a{color:var(--brand)}
+footer{padding:0 0 40px;color:var(--muted);font-size:13px}
+.sr{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">Class 8 &middot; NCERT &middot; 2026&ndash;27</span>
+    <h1>All your Class 8 books, one tap away</h1>
+    <p class="lead">Open free NCERT textbooks chapter by chapter, or browse workbooks, guides, foundation and Olympiad books from other publishers. Every link goes to the official NCERT site or the publisher&rsquo;s own page.</p>
+    <p class="credit">Created by <strong>Sabari Gireesh</strong></p>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="tabs" role="group" aria-label="Choose a library">
+      <button class="tab" type="button" data-v="ncert" aria-pressed="true">NCERT library (free)</button>
+      <button class="tab" type="button" data-v="shop" aria-pressed="false">Publisher catalogue <small>(e.g. MTG, Pearson, Oswaal)</small></button>
+    </div>
+    <label class="sr" for="q">Search</label>
+    <input id="q" class="search" type="search" autocomplete="off">
+    <div class="chips" id="chips" role="group" aria-label="Filter by subject"></div>
+    <div class="filters" id="filters" hidden>
+      <select id="acc" aria-label="Filter by free or paid"><option value="All">Free &amp; paid</option><option value="Free">Free only</option><option value="Paid">Paid only</option></select>
+      <select id="pub" aria-label="Filter by publisher"></select>
+      <select id="typ" aria-label="Filter by book type"></select>
+    </div>
+    <div class="count" id="count" hidden aria-live="polite"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div id="grid" class="grid" aria-live="polite"></div>
+  <div id="empty" class="empty" hidden>Nothing matches your search. Try a different word or clear a filter.</div>
+
+  <div class="note" id="note-ncert">
+    <strong>Good to know.</strong> These books are published free by NCERT, and this site only links to NCERT&rsquo;s own server (ncert.nic.in). No files are copied or stored here. Use the checkboxes to track chapters you have finished; your ticks are saved only on this device.
+    If a link ever fails, open the <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">official NCERT textbook page</a> and choose Class VIII. Always follow the books your school has prescribed. Site by <strong>Sabari Gireesh</strong>.
+  </div>
+  <div class="note" id="note-shop" hidden>
+    <strong>About this catalogue.</strong> Each entry links to the publisher&rsquo;s own page or catalogue, and every link is labelled: <em>Buy</em> opens the publisher&rsquo;s store, <em>Free preview</em> and <em>Free download</em> open free samples, and <em>Publisher catalogue</em> opens an information page. The catalogue covers the 2026&ndash;27 session: books are listed only if their page shows a 2026&ndash;27 (or newer) edition or they follow the current NCERT syllabus. <em>Free</em> means a free official download; <em>Paid</em> books may still have a free preview. Only books I could confirm are listed, and none of the links are affiliate links. Editions, prices and stock change often, so check the details on the publisher&rsquo;s page, and follow the books your school prescribes.
+  </div>
+</main>
+
+<footer class="wrap">
+  <div class="credits">
+    <div><strong>Created, designed and maintained by Sabari Gireesh.</strong></div>
+    <div>Idea, book selection and site content: <strong>Sabari Gireesh</strong>.</div>
+    <div>Textbooks, chapters and ZIP files: &copy; <strong>NCERT</strong> (ncert.nic.in), linked from NCERT&rsquo;s own server.</div>
+    <div>Book details and links: <strong>MTG Learning Media, Pearson India / Trishna Knowledge Systems, Oswaal Books, Disha Publication, Arihant and Educart</strong>.</div>
+    <div>Free sample papers: <strong>Science Olympiad Foundation (SOF)</strong>. Edition previews: <strong>O&rsquo;Reilly</strong> and <strong>Pearson India catalogues</strong>.</div>
+    <div>Catalogue research and code written with help from <strong>Claude</strong> (Anthropic).</div>
+    <div>Book titles, covers and publisher names belong to their owners. This is an independent study aid and is not run by NCERT, CBSE, SOF or any publisher listed.</div>
+    <div>&copy; 2026 Sabari Gireesh. All rights reserved for the site design and code.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+
+var BASE = "https://ncert.nic.in/textbook/pdf/";
+
+/* Verified Class 8 (2026-27) book list. Code = NCERT file prefix. */
+var BOOKS = [
+  { id:"maths1", subject:"Maths", color:"var(--maths)", title:"Ganita Prakash, Part I", sub:"Mathematics",
+    en:{ code:"hegp1", chapters:["A Square and A Cube","Power Play","A Story of Numbers","Quadrilaterals","Number Play","We Distribute, Yet Things Multiply","Proportional Reasoning-1"] },
+    hi:{ code:"hhgp1", name:"Ganita Prakash, Part I (Hindi medium)", chapters:7 } },
+  { id:"maths2", subject:"Maths", color:"var(--maths)", title:"Ganita Prakash, Part II", sub:"Mathematics",
+    en:{ code:"hegp2", chapters:["Fractions in Disguise","The Baudhayana-Pythagoras Theorem","Proportional Reasoning-2","Exploring Some Geometric Themes","Tales by Dots and Lines","Algebra Play","Area"] } },
+  { id:"science", subject:"Science", color:"var(--science)", title:"Curiosity", sub:"Science",
+    en:{ code:"hecu1", chapters:["Exploring the Investigative World of Science","The Invisible Living World: Beyond Our Naked Eye","Health: The Ultimate Treasure","Electricity: Magnetic and Heating Effects","Exploring Forces","Pressure, Winds, Storms, and Cyclones","Particulate Nature of Matter","Nature of Matter: Elements, Compounds, and Mixtures","The Amazing World of Solutes, Solvents, and Solutions","Light: Mirrors and Lenses","Keeping Time with the Skies","How Nature Works in Harmony","Our Home: Earth, a Unique Life Sustaining Planet"] },
+    hi:{ code:"hhcu1", name:"Jigyasa (Hindi medium)", chapters:13 } },
+  { id:"social1", subject:"Social Science", color:"var(--social)", title:"Exploring Society: India and Beyond, Part I", sub:"Social Science",
+    en:{ code:"hees1", chapters:["Natural Resources and Their Use","Reshaping India\u2019s Political Map","The Rise of the Marathas","The Colonial Era in India","Universal Franchise and India\u2019s Electoral System","The Parliamentary System: Legislature and Executive","Factors of Production"] },
+    hi:{ code:"hhes1", name:"Samaj Ka Aadhyan: Bharat or uske aage, Part I (Hindi medium)", chapters:7 } },
+  { id:"social2", subject:"Social Science", color:"var(--social)", title:"Exploring Society: India and Beyond, Part II", sub:"Social Science",
+    en:{ code:"hees2", chapters:["World Geography: Some Glimpses","India\u2019s Long Road to Independence","A Journey Through Indian Architecture","The Role of the Judiciary in Our Society","Citizenship: Rights and Duties","Dynamics of Population","India\u2019s Urban Landscape","Cultural Currents: 13th to 17th Centuries"] } },
+  { id:"english", subject:"English", color:"var(--english)", title:"Poorvi", sub:"English",
+    unit:"Unit",
+    en:{ code:"hepr1", chapters:["Wit and Wisdom","Values and Dispositions","Mystery and Magic","Environment","Science and Curiosity"] } },
+  { id:"hindi", subject:"Hindi", color:"var(--hindi)", title:"Malhar (\u092E\u0932\u094D\u0939\u093E\u0930)", sub:"Hindi",
+    en:{ code:"hhml1", count:10 } },
+  { id:"sanskrit", subject:"Sanskrit", color:"var(--sanskrit)", title:"Deepakam (\u0926\u0940\u092A\u0915\u092E\u094D)", sub:"Sanskrit",
+    en:{ code:"hsde1", count:16 } }
+];
+
+var SUBJECTS = ["All","Maths","Science","Social Science","English","Hindi","Sanskrit"];
+
+/* ---------- Publisher catalogue ----------
+   Every entry below was found on the publisher's own site (or an official catalogue/sample page).
+   Row = [title, subject, publisher, type, edition/year, [links], note]
+   Link = [kind, url, optional label]  kind: buy | preview | free | info */
+function B(u){ return ["buy",u,"Buy on publisher site"]; }
+function V(u,l){ return ["preview",u,l||"Free preview"]; }
+function F(u){ return ["free",u,"Free download (SOF)"]; }
+function I(u){ return ["info",u,"Publisher catalogue"]; }
+
+var MTG="MTG", ARI="Arihant", OSW="Oswaal", PEA="Pearson / Trishna", DIS="Disha", EDU="Educart", PW="PW (Physics Wallah)", SOF="SOF";
+var PEARSON_CAT="https://pearsoned.co.in/web/Category/Competitive_Exams/Testprep/IIT_Foundation_Series.aspx";
+var AR="https://arihantbooks.com/products/", OS="https://oswaalbooks.com/products/", DI="https://dishapublication.com/products/", ED="https://www.educart.co/school-books/";
+
+var ITEMS = [
+ ["NCERT Buddy Mathematics Workbook (Ganita Prakash), Part 2","Maths",MTG,"Workbook","Class 8, NCERT-based",[B("https://mtg.in/school-books-boards/ncert-solutions/ncert-buddy-mathematics-part-2-workbook-ganita-prakash-for-class-8/")]],
+ ["NCERT Buddy Science Workbook (Curiosity)","Science",MTG,"Workbook","Class 8, NCERT-based",[B("https://mtg.in/?p=4614531")]],
+ ["NCERT Textbook + Exemplar Problem Solutions: Mathematics (Ganita Prakash Part I & II)","Maths",MTG,"Solutions","Class 8",[B("https://mtg.in/?p=24176")]],
+ ["NCERT Textbook + Exemplar Problem Solutions: Science (Curiosity)","Science",MTG,"Solutions","Class 8",[B("https://mtg.in/?p=24177")]],
+ ["Class 8 Maths Practice-cum-Workbook with NEP Guidelines","Maths",MTG,"Workbook","Class 8",[B("https://mtg.in/?p=24295")]],
+ ["Class 8 Science Practice-cum-Workbook with NEP Guidelines","Science",MTG,"Workbook","Class 8",[B("https://mtg.in/?p=24303")]],
+ ["Olympiad Prep-Guide (OPG): Mathematics (IMO)","Maths",MTG,"Olympiad prep","For SOF 2026-27 exam",[B("https://mtg.in/?p=24618")],"Detailed theory with a self test."],
+ ["Olympiad Prep-Guide (OPG): General Knowledge (IGKO)","General Knowledge",MTG,"Olympiad prep","For SOF 2026-27 exam",[B("https://mtg.in/?p=4777446")]],
+ ["Olympiad Workbook + Reasoning Book Combo: ISO, IMO, IEO, ICSO, IGKO, ISSO (set of 7)","Multi-subject",MTG,"Olympiad prep","For SOF 2026-27 exam",[B("https://mtg.in/?p=1489139")]],
+ ["ISO & IMO Combo: Workbook, Prep-Guide and Previous Years\u2019 Papers (set of 6)","Multi-subject",MTG,"Olympiad prep","For SOF 2026-27 exam",[B("https://mtg.in/?p=3287206")]],
+
+ ["NCERT Workbook Mathematics Class 8: Ganita Prakash (Part 1 & 2)","Maths",ARI,"Workbook","Updated for NCERT Apr 2025 & Jan 2026",[B(AR+"ncert-workbook-mathematics-class-8-ganita-prakash-part-1-2-activity-based-questions-updated-april-2025-jan-2026")],"Activity-based questions. ISBN 9789373943381."],
+ ["Workbook Curiosity Class 8 (Science), Activity Based Questions","Science",ARI,"Workbook","Based on new NCERT",[B(AR+"workbook-curiosity-class-8-activity-based-questions-based-on-new-ncert-released-on-april-2025")],"ISBN 9789370789500."],
+ ["Combo of Workbooks Class 8: English, Curiosity, Ganita Prakash & Exploring Society","Multi-subject",ARI,"Workbook","Based on new NCERT",[B(AR+"combo-of-workbook-class-8-english-curiosity-ganita-prakash-exploring-society-based-on-new-ncert-released-on-april-2025")]],
+ ["Combo of Workbooks Class 8: Deepakam, Poorvi, Curiosity, Malhar, Ganita Prakash & Exploring Society","Multi-subject",ARI,"Workbook","Based on new NCERT",[B(AR+"combo-of-workbook-clas-8-deepkam-sanskrit-poorvi-english-curiosity-malhar-hindi-ganita-prakash-exploring-society-india-and-beyond-based-on-new-ncert-released-on-april-2025")]],
+
+ ["One For All Workbook: Mathematics (Ganita Prakash) Class 8","Maths",OSW,"Workbook","NCERT & CBSE",[B(OS+"ncert-cbse-one-for-all-workbook-mathematics-ganita-prakash-class-8")],"ISBN 9789373016887."],
+ ["One For All Question Bank: Mathematics (Ganita Prakash) Class 8","Maths",OSW,"Question bank","NCERT & CBSE",[B(OS+"one-for-all-question-bank-ncert-cbse-class-8-mathematics-ganita-prakash")],"ISBN 9789373017280."],
+ ["One For All Question Banks: Mathematics (Ganita Prakash) Part 1 & Part 2 (set of 2)","Maths",OSW,"Question bank","NCERT & CBSE",[B(OS+"oswaal-one-for-all-question-banks-ncert-cbse-class-8-set-of-2-books-mathematics-ganita-prakash-part-1-part-2-for-latest-exam")]],
+ ["One For All Question Banks Class 8 (Maths, Science, Social Science, English)","Multi-subject",OSW,"Question bank","NCERT & CBSE",[["buy","https://oswaalbooks.com/collections/ncert-question-banks-for-class-8","Open collection page"]],"Set of 4 and single-subject books are listed on the collection page."],
+
+ ["Pearson IIT Foundation Mathematics Class 8","Maths",PEA,"Foundation course","2026 edition (13th ed. 2025 in catalogue)",[I(PEARSON_CAT),V("https://www.oreilly.com/library/view/-/9789371367707/","Preview 2026 ed. (O\u2019Reilly)")],"For JEE, NTSE and Olympiads. ISBN 9789361594922 (2025)."],
+ ["Pearson IIT Foundation Physics Class 8","Science",PEA,"Foundation course","2026 edition (13th ed. 2025 in catalogue)",[I(PEARSON_CAT),V("https://www.oreilly.com/library/view/pearson-iit-foundation/9789371366977/","Preview 2026 ed. (O\u2019Reilly)")],"ISBN 9789361592683 (2025)."],
+ ["Nvision Foundation Mathematics Grade 8","Maths",PEA,"Foundation course","3rd ed., 2026",[I("https://in.pearson.com/content/dam/region-growth/india/pearson-india/in-pdc/pdf/NBI-Jan-May-2026.pdf")],"ISBN 9789371360012. Link opens Pearson\u2019s catalogue PDF."],
+
+ ["Olympiad Champs Mathematics Class 8 (New Syllabus) with Chapter-wise Previous Year Questions","Maths",DIS,"Olympiad prep","7th ed., for 2027 exam",[B(DI+"disha-olympiad-champs-new-syllabus-mathematics-class-8-with-chapter-wise-previous-year-questions-7th-edition-complete-prep-guide-with-theory-pyqs-past-practice-exercise-2027-exam")]],
+ ["Olympiad Champs English Class 8 with Chapter-wise Previous Year Questions","English",DIS,"Olympiad prep","7th ed., for 2027 exam",[B(DI+"disha-olympiad-champs-english-class-8-with-chapter-wise-previous-year-questions-7th-edition-complete-prep-guide-with-theory-pyqs-past-practice-exercise-2027-exam")]],
+ ["Olympiad Champs Computer Science Class 8 with Chapter-wise Previous Year Questions","Computer Science",DIS,"Olympiad prep","5th ed., for 2027 exam",[B(DI+"disha-olympiad-champs-computer-science-class-8-with-chapter-wise-previous-year-questions-5th-edition-cyber-informatics-theory-pyqs-past-practice-exercise-2027-exam")]],
+ ["Olympiad Champs New Syllabus Social Studies & General Knowledge Class 8","Social Science",DIS,"Olympiad prep","5th ed., for 2027 exam",[B(DI+"disha-olympiad-champs-new-syllabus-social-studies-general-knowledge-class-8-with-chapter-wise-previous-year-questions-5th-edition-theory-pyqs-past-practice-exercise-2027-exam")]],
+ ["New Syllabus Foundation Class 8: Physics, Chemistry, Mathematics & Biology (combo of 4)","Multi-subject",DIS,"Foundation course","7th ed., 2026-27",[B(DI+"disha-new-syllabus-foundation-class-8-physics-chemistry-mathematics-biology-with-case-study-approach-for-iit-jee-neet-olympiad-cuet-board-exams-7th-edition-foundation-course-2026-27")],"For IIT JEE, NEET, Olympiads and boards."],
+ ["New Syllabus Foundation Class 8 Physics (NCERT Curiosity)","Science",DIS,"Foundation course","7th ed., 2026-27",[B(DI+"disha-new-syllabus-foundation-class-8-physics-with-case-study-approach-for-iit-jee-neet-olympiad-cuet-board-exams-7th-edition-foundation-course-for-2026-2027-session")]],
+ ["New Syllabus Foundation Class 8 Biology (NCERT Curiosity)","Science",DIS,"Foundation course","7th ed., 2026-27",[B(DI+"disha-new-syllabus-foundation-class-8-biology-with-case-study-approach-for-iit-jee-neet-olympiad-cuet-board-exams-7th-edition-foundation-course-for-2026-2027-session")]],
+ ["New Syllabus Foundation Class 8 Mathematics (Ganita Prakash Part 1 & 2)","Maths",DIS,"Foundation course","7th ed., 2026-27",[["buy","https://dishapublication.com/collections/foundation-course-class-8-books","Open collection page"]]],
+ ["New Syllabus Foundation Class 8 Chemistry (NCERT Curiosity)","Science",DIS,"Foundation course","7th ed., 2026-27",[["buy","https://dishapublication.com/collections/foundation-course-class-8-books","Open collection page"]]],
+
+ ["Educart CBSE Class 8 All Subjects Combo (Science, Maths Part 1 & 2, SST, English)","Multi-subject",EDU,"Study guide","2026-27, set of 5",[B(ED+"educart-cbse-class-8-all-subjects-combo")]],
+ ["Educart NCERT & CBSE Class 8 Mathematics: Ganita Prakash Part 1 One Shot","Maths",EDU,"Study guide","2026-27",[B(ED+"educart-ncert-cbse-class-8-mathematics-ganita-prakash-part-1-one-shot-strictly-based-on-new-ncert-textbook")],"Reference guide and practice workbook with pull-out sheets."],
+ ["Educart NCERT & CBSE Class 8 Science: Curiosity One Shot","Science",EDU,"Study guide","2026-27",[B(ED+"educart-cbse-class-8-science-book-curiosity-strictly-based-on-new-ncert-textbook")],"Reference guide and practice workbook with pull-out sheets."],
+ ["Educart GK Knowledge Booster Textbook for Class 8","General Knowledge",EDU,"Textbook","Class 8",[B(ED+"educart-gk-knowledge-booster-textbook-for-class-8")]],
+
+
+ ["SOF IGKO (General Knowledge Olympiad) Sample Paper, Class 8","General Knowledge",SOF,"Sample paper","2026-27",[F("https://sofworld.org/download/file/fid/73708")],"Official sample paper from the Science Olympiad Foundation."],
+ ["SOF IMO (Mathematics Olympiad) Sample Paper, Class 8","Maths",SOF,"Sample paper","2026-27",[F("https://sofworld.org/download/file/fid/73718")],"Official sample paper from the Science Olympiad Foundation."],
+ ["SOF Social Studies Olympiad Sample Paper, Class 8","Social Science",SOF,"Sample paper","2026-27",[F("https://sofworld.org/download/file/fid/73685")],"Official sample paper from the Science Olympiad Foundation."]
+];
+
+var SHOP_SUBJECTS = ["All","Maths","Science","Social Science","English","Computer Science","General Knowledge","Multi-subject"];
+var SUBJ_COLOR = {"Maths":"var(--maths)","Science":"var(--science)","Social Science":"var(--social)","English":"var(--english)","General Knowledge":"var(--gk)","Computer Science":"var(--sanskrit)","Multi-subject":"var(--multi)"};
+
+/* ---------- helpers ---------- */
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function pad(n){ return (n<10?"0":"")+n; }
+function pdf(code,n){ return BASE+code+pad(n)+".pdf"; }
+function zip(code){ return BASE+code+"dd.zip"; }
+function front(code){ return BASE+code+"ps.pdf"; }
+
+var store = {
+  get:function(k){ try{ return JSON.parse(localStorage.getItem(k)||"null"); }catch(e){ return null; } },
+  set:function(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
+};
+var done = store.get("c8-done") || {};
+var medium = store.get("c8-medium") || {};   // bookId -> "en" | "hi"
+var state = { view: store.get("c8-view")==="shop" ? "shop" : "ncert", subject:"All", q:"", pub:"All", typ:"All", acc:"All" };
+
+/* Build the chapter list for a book edition */
+function chaptersOf(book, lang){
+  var ed = lang==="hi" ? book.hi : book.en;
+  var out = [], i;
+  if(lang==="hi"){
+    for(i=1;i<=ed.chapters;i++) out.push({n:i,title:"Chapter "+i});
+  } else if(ed.chapters){
+    for(i=0;i<ed.chapters.length;i++) out.push({n:i+1,title:ed.chapters[i]});
+  } else {
+    for(i=1;i<=ed.count;i++) out.push({n:i,title:"Chapter "+i});
+  }
+  return out;
+}
+
+function hl(text,q){
+  if(!q) return esc(text);
+  var i = text.toLowerCase().indexOf(q);
+  if(i<0) return esc(text);
+  return esc(text.slice(0,i))+"<mark>"+esc(text.slice(i,i+q.length))+"</mark>"+esc(text.slice(i+q.length));
+}
+
+/* ---------- render ---------- */
+function renderChips(){
+  var list = state.view==="shop" ? SHOP_SUBJECTS : SUBJECTS;
+  document.getElementById("chips").innerHTML = list.map(function(s){
+    return '<button class="chip" type="button" data-s="'+esc(s)+'" aria-pressed="'+(state.subject===s)+'">'+esc(s)+'</button>';
+  }).join("");
+}
+
+function fillSelect(id,label,key){
+  var seen = {}, counts = [], el = document.getElementById(id);
+  ITEMS.forEach(function(it){ var v = it[key]; if(!seen[v]){ seen[v]=0; counts.push(v); } seen[v]++; });
+  el.innerHTML = '<option value="All">'+label+'</option>'+counts.map(function(v){
+    return '<option value="'+esc(v)+'">'+esc(v)+' ('+seen[v]+')</option>';
+  }).join("");
+}
+
+function renderBook(book, q){
+  var lang = (medium[book.id]==="hi" && book.hi) ? "hi" : "en";
+  var ed = lang==="hi" ? book.hi : book.en;
+  var title = lang==="hi" ? ed.name : book.title;
+  var chs = chaptersOf(book,lang);
+  var bookMatch = q && (book.title.toLowerCase().indexOf(q)>-1 || book.sub.toLowerCase().indexOf(q)>-1 || title.toLowerCase().indexOf(q)>-1);
+  var shown = chs.filter(function(c){ return !q || bookMatch || c.title.toLowerCase().indexOf(q)>-1; });
+  if(q && !shown.length) return "";
+
+  var doneCount = chs.filter(function(c){ return done[ed.code+pad(c.n)]; }).length;
+  var pct = Math.round(doneCount*100/chs.length);
+  var label = book.unit || "Chapter";
+
+  var h = '<article class="book" style="--c:'+book.color+'" data-id="'+book.id+'">';
+  h += '<div class="top"><div class="tag">'+esc(book.sub)+'</div>';
+  h += '<h2>'+esc(title)+'</h2>';
+  h += '<p class="sub">'+chs.length+' '+(book.unit?"units":"chapters")+' &middot; '+(lang==="hi"?"Hindi medium":"English / main edition")+'</p>';
+  h += '<div class="row">';
+  if(book.hi){
+    h += '<div class="seg" role="group" aria-label="Choose edition">'+
+      '<button type="button" data-m="en" data-b="'+book.id+'" aria-pressed="'+(lang==="en")+'">English</button>'+
+      '<button type="button" data-m="hi" data-b="'+book.id+'" aria-pressed="'+(lang==="hi")+'">\u0939\u093F\u0928\u094D\u0926\u0940</button></div>';
+  }
+  h += '<a class="btn primary" href="'+zip(ed.code)+'" target="_blank" rel="noopener noreferrer">Full book (ZIP)</a>';
+  if(lang==="en"){ /* contents PDF is published for the main editions */
+    h += '<a class="btn" href="'+front(ed.code)+'" target="_blank" rel="noopener noreferrer">Contents</a>';
+  }
+  h += '</div>';
+  h += '<div class="prog" aria-hidden="true"><i style="width:'+pct+'%"></i></div>';
+  h += '<div class="proglbl">'+doneCount+' of '+chs.length+' marked as done</div></div>';
+
+  h += '<ol class="chs">';
+  shown.forEach(function(c){
+    var key = ed.code+pad(c.n);
+    var isDone = !!done[key];
+    h += '<li class="ch'+(isDone?' done':'')+'">'+
+      '<input type="checkbox" data-k="'+key+'" aria-label="Mark '+esc(label+" "+c.n)+' as done"'+(isDone?' checked':'')+'>'+
+      '<a href="'+pdf(ed.code,c.n)+'" target="_blank" rel="noopener noreferrer">'+
+      '<span class="n">'+c.n+'</span><span class="t">'+hl(c.title,bookMatch?"":q)+'</span></a>'+
+      '<span class="go" aria-hidden="true">PDF</span></li>';
+  });
+  h += '</ol></article>';
+  return h;
+}
+
+function access(it){ return it[5].some(function(l){ return l[0]==="free"; }) ? "Free" : "Paid"; }
+function renderItem(it,q){
+  var h = '<article class="item" style="--c:'+(SUBJ_COLOR[it[1]]||"var(--brand)")+'">';
+  h += '<div class="tag">'+esc(it[1])+' &middot; '+esc(it[3])+' &middot; <span class="acc '+access(it).toLowerCase()+'">'+access(it)+'</span></div>';
+  h += '<h3>'+hl(it[0],q)+'</h3>';
+  h += '<p class="meta">'+esc(it[2])+(it[4]?' &middot; '+esc(it[4]):'')+'</p>';
+  if(it[6]) h += '<p class="note2">'+esc(it[6])+'</p>';
+  h += '<div class="links">';
+  it[5].forEach(function(l){
+    var cls = l[0]==="buy" ? "btn primary" : l[0]==="preview" ? "btn preview" : l[0]==="free" ? "btn free" : "btn";
+    h += '<a class="'+cls+'" href="'+esc(l[1])+'" target="_blank" rel="noopener noreferrer">'+esc(l[2])+'</a>';
+  });
+  return h+'</div></article>';
+}
+
+function renderShop(q){
+  var list = ITEMS.filter(function(it){
+    if(state.subject!=="All" && it[1]!==state.subject) return false;
+    if(state.pub!=="All" && it[2]!==state.pub) return false;
+    if(state.acc!=="All" && access(it)!==state.acc) return false;
+    if(state.typ!=="All" && it[3]!==state.typ) return false;
+    if(!q) return true;
+    return (it[0]+" "+it[1]+" "+it[2]+" "+it[3]+" "+(it[4]||"")+" "+(it[6]||"")).toLowerCase().indexOf(q)>-1;
+  });
+  var c = document.getElementById("count");
+  c.textContent = "Showing "+list.length+" of "+ITEMS.length+" listings";
+  return list.map(function(it){ return renderItem(it,q); }).join("");
+}
+
+function render(){
+  var q = state.q.trim().toLowerCase();
+  var html = "";
+  if(state.view==="shop"){
+    html = renderShop(q);
+  } else {
+    BOOKS.forEach(function(b){
+      if(state.subject!=="All" && b.subject!==state.subject) return;
+      html += renderBook(b,q);
+    });
+  }
+  document.getElementById("grid").innerHTML = html;
+  document.getElementById("empty").hidden = !!html;
+}
+
+function applyView(){
+  var shop = state.view==="shop";
+  Array.prototype.forEach.call(document.querySelectorAll(".tab"),function(t){
+    t.setAttribute("aria-pressed", String(t.getAttribute("data-v")===state.view));
+  });
+  document.getElementById("filters").hidden = !shop;
+  document.getElementById("count").hidden = !shop;
+  document.getElementById("note-ncert").hidden = shop;
+  document.getElementById("note-shop").hidden = !shop;
+  document.getElementById("q").placeholder = shop
+    ? "Search a title, publisher or subject, e.g. Olympiad, Disha, workbook"
+    : "Search a chapter or book, e.g. cyclones, Marathas, algebra";
+  renderChips(); render();
+}
+
+/* ---------- events ---------- */
+document.querySelector(".tabs").addEventListener("click",function(e){
+  var t = e.target.closest(".tab"); if(!t) return;
+  state.view = t.getAttribute("data-v"); state.subject = "All";
+  store.set("c8-view",state.view);
+  applyView();
+});
+document.getElementById("chips").addEventListener("click",function(e){
+  var b = e.target.closest(".chip"); if(!b) return;
+  state.subject = b.getAttribute("data-s");
+  renderChips(); render();
+});
+document.getElementById("q").addEventListener("input",function(e){
+  state.q = e.target.value; render();
+});
+document.getElementById("acc").addEventListener("change",function(e){ state.acc = e.target.value; render(); });
+document.getElementById("pub").addEventListener("change",function(e){ state.pub = e.target.value; render(); });
+document.getElementById("typ").addEventListener("change",function(e){ state.typ = e.target.value; render(); });
+document.getElementById("grid").addEventListener("click",function(e){
+  var m = e.target.closest("button[data-m]");
+  if(m){
+    medium[m.getAttribute("data-b")] = m.getAttribute("data-m");
+    store.set("c8-medium",medium); render();
+  }
+});
+document.getElementById("grid").addEventListener("change",function(e){
+  var cb = e.target;
+  if(cb && cb.matches('input[type="checkbox"][data-k]')){
+    if(cb.checked) done[cb.getAttribute("data-k")] = 1; else delete done[cb.getAttribute("data-k")];
+    store.set("c8-done",done);
+    var y = window.scrollY; render(); window.scrollTo(0,y);
+  }
+});
+
+fillSelect("pub","All publishers",2);
+fillSelect("typ","All book types",3);
+applyView();
+})();
+</script>
+</body>
+</html>
